@@ -1,0 +1,19 @@
+# Standardised Prompt for AI-Assisted EFL Item Generation (Phase 1)
+
+Date generated: 2027-01-01
+Target corpus split: 77 items (58 mcq_vocab, 19 mcq_grammar), matched 1:1 to the 77 human-authored items.
+Target level: CEFR B2+ to C1 (Grade 9 specialised high school entrance examination preparation).
+Post-processing: Answer keys were randomly balanced across options A-D (A: 19, B: 19, C: 20, D: 19) using a fixed random seed (20270101) without altering stem or option wording.
+--- Batch 1 Prompt (40 mcq_vocab) ---
+
+Generate 40 multiple-choice English questions (4 options: A, B, C, D) for advanced Grade 9 EFL students preparing for a competitive specialised high school entrance exam (CEFR B2+ to C1). Focus on advanced vocabulary, collocations, idioms, and phrasal verbs. Output strictly as a CSV table with these exact headers:
+item_type,stem,option_a,option_b,option_c,option_d,answer_key,target_cefr
+Set item_type to mcq_vocab for all 40 rows. Use "_____" for the blank. Do not include numbering or extra commentary.
+
+--- Batch 2 Prompt (18 mcq_vocab + 19 mcq_grammar) ---
+Generate 37 multiple-choice English questions (4 options: A, B, C, D) for advanced Grade 9 EFL students preparing for a competitive specialised high school entrance exam (CEFR B2+ to C1):
+- First 18 items: advanced vocabulary, collocations, idioms, and phrasal verbs (set item_type to mcq_vocab).
+- Next 19 items: advanced grammar structures such as inversion, subjunctive, participles, cleft sentences, and complex connectors (set item_type to mcq_grammar).
+Output strictly as a CSV table with these exact headers:
+item_type,stem,option_a,option_b,option_c,option_d,answer_key,target_cefr
+Use "_____" for the blank. Do not include numbering or extra commentary.
