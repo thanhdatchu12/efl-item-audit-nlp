@@ -1,0 +1,177 @@
+{
+  "dataset": {
+    "total_items": 154,
+    "human_items": 77,
+    "ai_assisted_items": 77
+  },
+  "mann_whitney_u": [
+    {
+      "feature": "stem_word_count",
+      "human_median": 14.0,
+      "human_iqr": 5.0,
+      "ai_median": 13.0,
+      "ai_iqr": 2.0,
+      "u_statistic": 3708.5,
+      "p_value": 0.006741,
+      "rank_biserial_r": -0.251
+    },
+    {
+      "feature": "avg_word_length",
+      "human_median": 4.4286,
+      "human_iqr": 1.0556,
+      "ai_median": 5.4,
+      "ai_iqr": 0.9295,
+      "u_statistic": 1153.0,
+      "p_value": 0.0,
+      "rank_biserial_r": 0.6111
+    },
+    {
+      "feature": "type_token_ratio",
+      "human_median": 0.9333,
+      "human_iqr": 0.1,
+      "ai_median": 0.9286,
+      "ai_iqr": 0.0833,
+      "u_statistic": 2853.0,
+      "p_value": 0.679849,
+      "rank_biserial_r": 0.0376
+    },
+    {
+      "feature": "content_word_ratio",
+      "human_median": 0.5,
+      "human_iqr": 0.127,
+      "ai_median": 0.5833,
+      "ai_iqr": 0.1154,
+      "u_statistic": 1951.5,
+      "p_value": 0.000246,
+      "rank_biserial_r": 0.3417
+    },
+    {
+      "feature": "long_word_ratio",
+      "human_median": 0.1765,
+      "human_iqr": 0.1746,
+      "ai_median": 0.3333,
+      "ai_iqr": 0.1667,
+      "u_statistic": 1314.5,
+      "p_value": 0.0,
+      "rank_biserial_r": 0.5566
+    },
+    {
+      "feature": "clause_complexity_proxy",
+      "human_median": 2.0,
+      "human_iqr": 2.0,
+      "ai_median": 1.0,
+      "ai_iqr": 1.0,
+      "u_statistic": 3788.0,
+      "p_value": 0.001399,
+      "rank_biserial_r": -0.2778
+    },
+    {
+      "feature": "epistemic_marker_count",
+      "human_median": 0.0,
+      "human_iqr": 0.0,
+      "ai_median": 0.0,
+      "ai_iqr": 0.0,
+      "u_statistic": 3275.5,
+      "p_value": 0.103216,
+      "rank_biserial_r": -0.1049
+    },
+    {
+      "feature": "opt_len_mean",
+      "human_median": 8.0,
+      "human_iqr": 3.25,
+      "ai_median": 8.0,
+      "ai_iqr": 4.5,
+      "u_statistic": 3309.5,
+      "p_value": 0.21291,
+      "rank_biserial_r": -0.1164
+    },
+    {
+      "feature": "opt_len_cv",
+      "human_median": 0.1665,
+      "human_iqr": 0.1278,
+      "ai_median": 0.0952,
+      "ai_iqr": 0.0854,
+      "u_statistic": 4502.5,
+      "p_value": 0.0,
+      "rank_biserial_r": -0.5188
+    },
+    {
+      "feature": "key_vs_distractor_len_ratio",
+      "human_median": 0.9643,
+      "human_iqr": 0.285,
+      "ai_median": 1.0312,
+      "ai_iqr": 0.2067,
+      "u_statistic": 2289.5,
+      "p_value": 0.014672,
+      "rank_biserial_r": 0.2277
+    }
+  ],
+  "reliability_audit": {
+    "audit_protocol": "LLM-as-a-Judge Test-Retest Blind Audit (2 independent shuffled passes)",
+    "n_audited_items": 50,
+    "n_human_audited": 25,
+    "n_ai_audited": 25,
+    "mean_cohen_kappa": 0.9067,
+    "mean_exact_agreement_pct": 97.0,
+    "kappa_by_mode": [
+      {
+        "failure_mode": "obvious_distractor",
+        "cohen_kappa": 0.9548,
+        "exact_agreement_pct": 98.0,
+        "pass1_flagged": 16,
+        "pass2_flagged": 17
+      },
+      {
+        "failure_mode": "uniform_ai_phrasing",
+        "cohen_kappa": 0.876,
+        "exact_agreement_pct": 94.0,
+        "pass1_flagged": 21,
+        "pass2_flagged": 20
+      },
+      {
+        "failure_mode": "multiple_valid_keys",
+        "cohen_kappa": 0.898,
+        "exact_agreement_pct": 98.0,
+        "pass1_flagged": 5,
+        "pass2_flagged": 6
+      },
+      {
+        "failure_mode": "misaligned_difficulty",
+        "cohen_kappa": 0.898,
+        "exact_agreement_pct": 98.0,
+        "pass1_flagged": 6,
+        "pass2_flagged": 5
+      }
+    ],
+    "prevalence_by_source_consensus": [
+      {
+        "failure_mode": "obvious_distractor",
+        "human_count": 2,
+        "human_pct": 8.0,
+        "ai_assisted_count": 14,
+        "ai_assisted_pct": 56.0
+      },
+      {
+        "failure_mode": "uniform_ai_phrasing",
+        "human_count": 0,
+        "human_pct": 0.0,
+        "ai_assisted_count": 19,
+        "ai_assisted_pct": 76.0
+      },
+      {
+        "failure_mode": "multiple_valid_keys",
+        "human_count": 4,
+        "human_pct": 16.0,
+        "ai_assisted_count": 1,
+        "ai_assisted_pct": 4.0
+      },
+      {
+        "failure_mode": "misaligned_difficulty",
+        "human_count": 4,
+        "human_pct": 16.0,
+        "ai_assisted_count": 1,
+        "ai_assisted_pct": 4.0
+      }
+    ]
+  }
+}

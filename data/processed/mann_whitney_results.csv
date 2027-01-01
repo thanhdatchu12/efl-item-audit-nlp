@@ -1,0 +1,11 @@
+feature,human_median,human_iqr,ai_median,ai_iqr,u_statistic,p_value,rank_biserial_r
+stem_word_count,14.0,5.0,13.0,2.0,3708.5,0.006741,-0.251
+avg_word_length,4.4286,1.0556,5.4,0.9295,1153.0,0.0,0.6111
+type_token_ratio,0.9333,0.1,0.9286,0.0833,2853.0,0.679849,0.0376
+content_word_ratio,0.5,0.127,0.5833,0.1154,1951.5,0.000246,0.3417
+long_word_ratio,0.1765,0.1746,0.3333,0.1667,1314.5,0.0,0.5566
+clause_complexity_proxy,2.0,2.0,1.0,1.0,3788.0,0.001399,-0.2778
+epistemic_marker_count,0.0,0.0,0.0,0.0,3275.5,0.103216,-0.1049
+opt_len_mean,8.0,3.25,8.0,4.5,3309.5,0.21291,-0.1164
+opt_len_cv,0.1665,0.1278,0.0952,0.0854,4502.5,0.0,-0.5188
+key_vs_distractor_len_ratio,0.9643,0.285,1.0312,0.2067,2289.5,0.014672,0.2277
