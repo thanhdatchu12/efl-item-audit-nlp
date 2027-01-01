@@ -84,7 +84,7 @@ The two item sources show complementary weakness profiles: AI-assisted drafts st
 ## How to Reproduce
 
 ```bash
-git clone https://github.com/<your-username>/efl-item-audit-nlp.git
+git clone https://github.com/thanhdatchu12/efl-item-audit-nlp.git
 cd efl-item-audit-nlp
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
